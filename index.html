@@ -1,0 +1,647 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Maison — Everyday Elegance</title>
+
+    <meta name="description" content="Discover timeless fashion and everyday essentials at Maison.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        Free shipping on orders above ₹2,499
+    </div>
+
+
+    <!-- Navbar -->
+    <header class="header">
+        <nav class="navbar">
+
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+                ☰
+            </button>
+
+            <a href="#" class="logo">maison<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Collections</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#about">Our Story</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="openCart">
+                    Bag <span id="cartCount">0</span>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="hero-text">
+
+                    <p class="eyebrow">THE ART OF EVERYDAY LIVING</p>
+
+                    <h1>
+                        Style that feels<br>
+                        like <span>you.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Discover timeless pieces designed for everyday living.
+                        Simple silhouettes, thoughtful details and effortless style.
+                    </p>
+
+                    <a href="#products" class="primary-btn">
+                        Explore Collection <span>↗</span>
+                    </a>
+
+                </div>
+
+                <div class="hero-bottom">
+                    <span>Designed for everyday elegance.</span>
+                    <span>01 — 04</span>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85"
+                    alt="Maison fashion collection"
+                >
+
+                <div class="hero-image-label">
+                    <span>THE NEW COLLECTION</span>
+                    <p>Made to be yours.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Categories Section -->
+        <section class="categories-section" id="categories">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">EXPLORE OUR WORLD</p>
+                    <h2>Find your <span>style.</span></h2>
+                </div>
+
+                <p class="section-description">
+                    Pieces that complement your lifestyle,
+                    not complicate it.
+                </p>
+
+            </div>
+
+
+            <div class="category-grid">
+
+                <a href="#products" class="category-card" data-category-link="women">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+                        alt="Women's fashion"
+                    >
+
+                    <div class="category-overlay">
+                        <span>01</span>
+                        <h3>Women</h3>
+                        <p>Explore collection ↗</p>
+                    </div>
+
+                </a>
+
+
+                <a href="#products" class="category-card" data-category-link="men">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=900&q=85"
+                        alt="Men's fashion"
+                    >
+
+                    <div class="category-overlay">
+                        <span>02</span>
+                        <h3>Men</h3>
+                        <p>Explore collection ↗</p>
+                    </div>
+
+                </a>
+
+
+                <a href="#products" class="category-card" data-category-link="accessories">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85"
+                        alt="Fashion accessories"
+                    >
+
+                    <div class="category-overlay">
+                        <span>03</span>
+                        <h3>Accessories</h3>
+                        <p>Explore collection ↗</p>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Products Section -->
+        <section class="products-section" id="products">
+
+            <div class="section-heading product-heading">
+
+                <div>
+                    <p class="eyebrow">CURATED FOR YOU</p>
+                    <h2>Everyday <span>essentials.</span></h2>
+                </div>
+
+                <a href="#products" class="text-link">
+                    View all products ↗
+                </a>
+
+            </div>
+
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+
+                <button class="filter-btn active" data-filter="all">
+                    All Products
+                </button>
+
+                <button class="filter-btn" data-filter="women">
+                    Women
+                </button>
+
+                <button class="filter-btn" data-filter="men">
+                    Men
+                </button>
+
+                <button class="filter-btn" data-filter="accessories">
+                    Accessories
+                </button>
+
+            </div>
+
+
+            <!-- Product Grid -->
+            <div class="product-grid" id="productGrid">
+
+
+                <!-- Product 1 -->
+                <div class="product-card" data-category="women">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=85"
+                            alt="Elegant women's outfit"
+                        >
+
+                        <span class="product-tag">BESTSELLER</span>
+
+                        <button class="add-btn" data-name="Classic Linen Shirt" data-price="1899">
+                            + Add
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+                        <div>
+                            <h3>Classic Linen Shirt</h3>
+                            <p>Women's Collection</p>
+                        </div>
+
+                        <span class="price">₹1,899</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Product 2 -->
+                <div class="product-card" data-category="men">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1618354691373-d851c5c3a6f7?auto=format&fit=crop&w=700&q=85"
+                            alt="Men's casual shirt"
+                        >
+
+                        <button class="add-btn" data-name="Everyday Oversized Tee" data-price="1299">
+                            + Add
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+                        <div>
+                            <h3>Everyday Oversized Tee</h3>
+                            <p>Men's Collection</p>
+                        </div>
+
+                        <span class="price">₹1,299</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Product 3 -->
+                <div class="product-card" data-category="accessories">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=85"
+                            alt="Minimal handbag"
+                        >
+
+                        <span class="product-tag">NEW</span>
+
+                        <button class="add-btn" data-name="Minimal Everyday Bag" data-price="2499">
+                            + Add
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+                        <div>
+                            <h3>Minimal Everyday Bag</h3>
+                            <p>Accessories</p>
+                        </div>
+
+                        <span class="price">₹2,499</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Product 4 -->
+                <div class="product-card" data-category="women">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=700&q=85"
+                            alt="Women's elegant outfit"
+                        >
+
+                        <button class="add-btn" data-name="Soft Summer Dress" data-price="2799">
+                            + Add
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+                        <div>
+                            <h3>Soft Summer Dress</h3>
+                            <p>Women's Collection</p>
+                        </div>
+
+                        <span class="price">₹2,799</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Product 5 -->
+                <div class="product-card" data-category="men">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=85"
+                            alt="Minimal fashion clothing"
+                        >
+
+                        <button class="add-btn" data-name="Relaxed Fit Trousers" data-price="2199">
+                            + Add
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+                        <div>
+                            <h3>Relaxed Fit Trousers</h3>
+                            <p>Men's Collection</p>
+                        </div>
+
+                        <span class="price">₹2,199</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Product 6 -->
+                <div class="product-card" data-category="accessories">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=700&q=85"
+                            alt="Minimal wristwatch"
+                        >
+
+                        <button class="add-btn" data-name="Classic Minimal Watch" data-price="3299">
+                            + Add
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+                        <div>
+                            <h3>Classic Minimal Watch</h3>
+                            <p>Accessories</p>
+                        </div>
+
+                        <span class="price">₹3,299</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Product 7 -->
+                <div class="product-card" data-category="women">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=700&q=85"
+                            alt="Women's modern clothing"
+                        >
+
+                        <button class="add-btn" data-name="Classic Neutral Top" data-price="1599">
+                            + Add
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+                        <div>
+                            <h3>Classic Neutral Top</h3>
+                            <p>Women's Collection</p>
+                        </div>
+
+                        <span class="price">₹1,599</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Product 8 -->
+                <div class="product-card" data-category="accessories">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=700&q=85"
+                            alt="Fashion accessories and essentials"
+                        >
+
+                        <button class="add-btn" data-name="Weekend Essentials" data-price="999">
+                            + Add
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+                        <div>
+                            <h3>Weekend Essentials</h3>
+                            <p>Accessories</p>
+                        </div>
+
+                        <span class="price">₹999</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Promo Banner -->
+        <section class="promo-section">
+
+            <div class="promo-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1400&q=85"
+                    alt="Maison lifestyle collection"
+                >
+
+            </div>
+
+            <div class="promo-content">
+
+                <p class="eyebrow">LESS, BUT BETTER.</p>
+
+                <h2>Make room for<br><span>the essentials.</span></h2>
+
+                <p>
+                    Thoughtfully selected pieces. Timeless designs.
+                    A wardrobe that makes every day feel a little special.
+                </p>
+
+                <a href="#products" class="primary-btn">
+                    Discover Maison <span>↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+
+            <p class="eyebrow">OUR PHILOSOPHY</p>
+
+            <h2>
+                Fashion fades.<br>
+                <span>Feeling stays.</span>
+            </h2>
+
+            <p class="about-description">
+                Maison is built around the idea that good style doesn't need
+                to be complicated. We believe in timeless pieces, quality
+                essentials and the confidence of feeling like yourself.
+            </p>
+
+        </section>
+
+
+        <!-- Newsletter -->
+        <section class="newsletter-section">
+
+            <div class="newsletter-content">
+
+                <p class="eyebrow">STAY IN THE LOOP</p>
+
+                <h2>A little something<br>in your <span>inbox.</span></h2>
+
+                <p>
+                    New collections, thoughtful inspiration and exclusive updates.
+                </p>
+
+                <form id="newsletterForm" class="newsletter-form">
+
+                    <input
+                        type="email"
+                        id="emailInput"
+                        placeholder="Enter your email address"
+                        required
+                    >
+
+                    <button type="submit">Subscribe ↗</button>
+
+                </form>
+
+                <p class="newsletter-message" id="newsletterMessage"></p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+
+                <a href="#" class="logo">maison<span>.</span></a>
+
+                <p>Everyday elegance.<br>Made for you.</p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Explore</h4>
+
+                <a href="#home">Home</a>
+                <a href="#categories">Collections</a>
+                <a href="#products">Shop</a>
+                <a href="#about">Our Story</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Information</h4>
+
+                <a href="#">Shipping & Returns</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Contact</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Follow us</h4>
+
+                <a href="#">Instagram ↗</a>
+                <a href="#">Pinterest ↗</a>
+                <a href="#">Facebook ↗</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Maison. All rights reserved.</p>
+
+            <p>Made with intention.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+
+    <!-- Cart Drawer -->
+    <aside class="cart-drawer" id="cartDrawer">
+
+        <div class="cart-header">
+
+            <h2>Your Bag <span id="drawerCount">(0)</span></h2>
+
+            <button id="closeCart" class="close-cart">✕</button>
+
+        </div>
+
+
+        <div class="cart-items" id="cartItems">
+
+            <p class="empty-cart">
+                Your bag is currently empty.
+            </p>
+
+        </div>
+
+
+        <div class="cart-footer">
+
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">₹0</strong>
+            </div>
+
+            <button class="checkout-btn" id="checkoutBtn">
+                Continue to Checkout
+            </button>
+
+            <p>Shipping and taxes calculated at checkout.</p>
+
+        </div>
+
+    </aside>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
